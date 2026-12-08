@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Gravador de Notas de Voz",
+    "slug": "gravador-notas-voz-simples",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Este app precisa do microfone para gravar as notas de voz."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Permita o acesso ao microfone para gravar suas notas de voz."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permita o acesso ao armazenamento para salvar os áudios.",
+          "savePhotosPermission": "Permita o acesso ao armazenamento para salvar os áudios.",
+          "granularPermissions": ["photo", "video"]
+        }
+      ]
+    ]
+  }
+}
